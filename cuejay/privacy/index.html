@@ -21,7 +21,7 @@
 <body>
 <main>
 <h1 id="cuejay--privacy-policy">CueJay — Privacy Policy</h1>
-<p>Effective 2026-12-16</p>
+<p>Effective 2026-12-19</p>
 <p>CueJay (&quot;CueJay&quot;) is a teleprompter app by WhyToday for Android, iOS and
 the web. This policy says what CueJay does with information about you. Contact:
 <a href="mailto:whytodaysupport@gmail.com">whytodaysupport@gmail.com</a>.</p>
@@ -30,7 +30,8 @@ the web. This policy says what CueJay does with information about you. Contact:
 <p>CueJay keeps your scripts and your videos on your device. There is no account,
 no server, no analytics, no crash reporting and no ads. WhyToday does not
 collect, sell or share personal information, and never sees your scripts or
-recordings.</p>
+recordings. Optional voice follow languages are downloaded from Hugging Face
+(see Voice follow); nothing about you is sent with them.</p>
 
 <h2 id="what-stays-on-your-device">What CueJay stores on your device</h2>
 <ul>
@@ -43,6 +44,11 @@ spacing, reading width, reading line position, contrast, reduced motion, the
 reader and recording countdowns, whether the camera and microphone explanation
 was shown, whether voice follow and button vibration are on, and the width of
 the script list on tablets.</li>
+<li><strong>Voice follow languages:</strong> the speech models of the languages
+you download, and your voice follow language setting (automatic or one
+language).</li>
+<li><strong>Floating script (Android):</strong> the position, size and text size
+of the floating window.</li>
 <li><strong>Takes (videos):</strong> each recording you make, saved inside CueJay's
 own storage, with a short record of its length, size, date, the camera used,
 whether it has sound, the name you give it, and which script it was read from.</li>
@@ -78,11 +84,28 @@ microphone, you can still record video without sound.</li>
 It asks for the microphone the first time you turn it on, and listens only
 while voice follow is on and the script is playing (in the recorder: only while
 a take is recording).</li>
-<li>Your speech is turned into text by a speech model built into the app,
+<li>Your speech is turned into text by a speech model
 <strong>on your device</strong>. The audio and the recognized words are used
 only to find your place in the script, are kept in memory for a few seconds,
-and are never saved, logged or sent anywhere. Voice follow works without an
-internet connection.</li>
+and are never saved, logged or sent anywhere. Once a language is on your
+device, voice follow works without an internet connection.</li>
+<li>English voice follow is built in. If you use voice follow in another
+language (German, Spanish, French or Russian), CueJay downloads that
+language's speech model once from <strong>Hugging Face</strong>
+(huggingface.co), a public host for such models. As with any download, Hugging
+Face can see your device's IP address and which file was requested. CueJay
+sends nothing else: not your scripts, not your speech, and no account or device
+identifier. After the download, voice follow works offline. You can delete a
+downloaded language in Settings &gt; Voice follow language.</li>
+</ul>
+
+<h2 id="floating-script">Floating script</h2>
+<ul>
+<li>On Android, CueJay Pro can show your script in a small window over other
+apps. This needs the &quot;Display over other apps&quot; permission, which you
+turn on yourself in Android settings and can turn off at any time.</li>
+<li>The window only shows your script on the screen: it cannot see or read
+other apps, and it does not use the camera or the microphone.</li>
 </ul>
 
 <h2 id="cuejay-pro">CueJay Pro purchases</h2>
@@ -116,12 +139,15 @@ is read.</li>
 buttons, which you can turn off in Settings.</li>
 <li><strong>Screen:</strong> kept awake while a script scrolls or the recorder is
 open.</li>
+<li><strong>Display over other apps</strong> (Android, optional): only for the
+floating script.</li>
 <li>&quot;Send feedback&quot; and &quot;Email support&quot; open your email app;
 &quot;Privacy policy&quot; opens this page in your browser. Help is built into
 the app and works offline.</li>
 </ul>
 <p>CueJay is installed and updated through Google Play or the App Store, which
-handle downloads under their own privacy policies.</p>
+handle downloads under their own privacy policies. Voice follow languages other
+than English come from Hugging Face, as described under Voice follow.</p>
 
 <h2 id="web-reader">Web reader</h2>
 <p>The browser version does not record. Scripts are kept in the browser tab and
