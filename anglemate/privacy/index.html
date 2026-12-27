@@ -17,9 +17,20 @@
   h3 { font-size: 1.05rem; margin-top: 1.75rem; }
   a { color: inherit; }
   h1 + p { color: var(--muted); }
+  a { overflow-wrap: anywhere; }
+  .site { max-width: 42rem; margin: 0 auto; padding: 1rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: center; }
+  .site a { padding: .5rem 0; }
+  .site .home { font-weight: 700; margin-right: auto; text-decoration: none; }
 </style>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 </head>
 <body>
+<nav class="site" aria-label="Why Today">
+<a class="home" href="/">why today.</a>
+<a href="/anglemate/">AngleMate</a>
+<a href="/#support">Support</a>
+</nav>
 <main>
 <h1 id="privacy-policy-for-anglemate">Privacy Policy for AngleMate</h1>
 <p>Last updated: December 24, 2026</p>
@@ -70,7 +81,7 @@
 <p>Live measurements and camera previews are used during operation and are not saved as a measurement history or recording. Local preferences remain until changed, app storage is cleared, or the app is removed. Backups or device transfers may retain or restore settings separately. The Premium status stored on your device is removed when you clear the app&#x27;s storage or delete the app. Restore purchase recovers it from your store account.</p>
 <p>On Android, you can remove local app data through <strong>Settings → Apps → AngleMate → Storage → Clear storage</strong>, or equivalent device controls. On iOS, deleting the app removes its app container; offloading retains its documents and data. Removing local data does not delete information already received by Google, Sentry, or an email service.</p>
 <p>The production Analytics property is configured for <strong>2 months</strong> of user/event data retention, with reset on new activity off. This setting does not apply to standard aggregated reports. There are no configured Google Ads or BigQuery links in the reviewed production property. See <a href="https://support.google.com/analytics/answer/7667196">Google Analytics data retention</a>.</p>
-<p>Our Sentry organization currently uses a free Business trial, followed by an automatic transition to the free Developer plan. Error events received during the trial retain their <strong>90-day</strong> retention period after the transition. New error events received after the transition have <strong>30-day</strong> retention. Switching plans does not shorten the retention of earlier trial events. These periods were confirmed by Sentry Support for our organization. See <a href="https://www.sentry.help/en/articles/13965075-what-happens-when-my-trial-expires">Sentry&#x27;s trial-expiry explanation</a>.</p>
+<p>Sentry keeps an error event for <strong>30 or 90 days</strong>, depending on the Sentry plan we use when it receives the event. A later change of plan does not shorten the retention of earlier events.</p>
 <p>We retain support communications for as long as reasonably necessary to address the inquiry and meet applicable legal obligations. Contact us to request deletion of information you provided or to ask about usage statistics or error reports.</p>
 <p>Where an Analytics installation can be identified, Google offers user-data deletion. This does not remove standard aggregated reports, and provider processing is not immediate. Sentry groups events into issues; deleting an issue can affect several reports, so we must check its scope before acting. Neither operation establishes immediate erasure from every provider backup. Information independently controlled by a provider is also subject to that provider&#x27;s privacy controls and policies.</p>
 <h2 id="10-your-privacy-rights-and-identification-limits">10. Your privacy rights and identification limits</h2>
