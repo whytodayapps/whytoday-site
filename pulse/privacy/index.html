@@ -17,12 +17,23 @@
   h3 { font-size: 1.05rem; margin-top: 1.75rem; }
   a { color: inherit; }
   h1 + p { color: var(--muted); }
+  a { overflow-wrap: anywhere; }
+  .site { max-width: 42rem; margin: 0 auto; padding: 1rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: center; }
+  .site a { padding: .5rem 0; }
+  .site .home { font-weight: 700; margin-right: auto; text-decoration: none; }
 </style>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 </head>
 <body>
+<nav class="site" aria-label="Why Today">
+<a class="home" href="/">why today.</a>
+<a href="/pulse/">Pulse</a>
+<a href="/#support">Support</a>
+</nav>
 <main>
 <h1 id="pulse--privacy-policy">Pulse — Privacy Policy</h1>
-<p>Effective 2026-11-30</p>
+<p>Effective 2026-12-28</p>
 <p>Pulse — Decibel Meter (&quot;Pulse&quot;) is an app for Android and iPhone by WhyToday. This policy
 says what Pulse does with information about you. Contact:
 <a href="mailto:whytodaysupport@gmail.com">whytodaysupport@gmail.com</a>.</p>
@@ -30,15 +41,19 @@ says what Pulse does with information about you. Contact:
 <ul>
 <li>Sound is analysed on your phone. <strong>Audio and sound levels never leave
 it.</strong> Pulse has no account and no server of its own.</li>
-<li>Two services receive some data, and only if you turn them on:
-<strong>Sentry</strong> (crash reports) and <strong>Google Analytics for Firebase</strong> (usage
-statistics). Both are <strong>off unless you turn them on</strong>: Pulse asks once,
-the first time you open it, and each has its own switch in Settings.</li>
+<li>Two services help us keep Pulse working and improve it: <strong>Sentry</strong>
+receives crash reports and <strong>Google Analytics for Firebase</strong> receives
+usage statistics (Android only). Both are on when you install Pulse, and each has its
+own switch in Settings to turn it off. Where the law requires consent
+(the EEA, the UK and Switzerland), usage statistics stay off unless the
+Google consent form asks about them and you say yes. If you made your choice in an earlier
+version of Pulse, it stays as you left it.</li>
 <li>The free version shows ads from <strong>Google AdMob</strong>. Where the law
-requires consent, a Google consent form asks you first; on iPhone,
-Apple's tracking prompt also asks before ads may use the advertising
-identifier. Pro, a one-time purchase, removes the ads.</li>
-<li>Pulse never reads your contacts or files. It reads your location only
+requires consent, a Google consent form asks you first. On iPhone,
+Pulse does not track you and asks Google only for ads that are not
+personalised. Pro, a one-time purchase, removes the ads.</li>
+<li>Pulse never reads your contacts or files. On iPhone it never reads
+your location. On Android it reads your location only
 if you tap &quot;Add this phone's location&quot; on a session, and that location
 stays on your phone.</li>
 </ul>
@@ -46,13 +61,16 @@ stays on your phone.</li>
 <ul>
 <li><strong>Microphone.</strong> Pulse uses the microphone only while the meter is on
 screen or while a recording session you started is running. During a
-session Android shows a &quot;Pulse is recording&quot; notification for as long
-as the session lasts, including with the screen locked.</li>
+session Android shows a recording notification with the current level for
+as long as the session lasts, including with the screen locked. On iPhone,
+a locked screen interrupts the recording, and it carries on when you come
+back to Pulse.</li>
 <li><strong>Sessions.</strong> Each recording is saved on the phone as a log of one
 sound level per second, with the notes you type: a title, a place, what
 made the noise, how it affected you, markers and a limit line. &quot;Place&quot;
 is text you type.</li>
-<li><strong>Location (optional).</strong> Only when you tap &quot;Add this phone's location&quot;
+<li><strong>Location (optional, Android only).</strong> Pulse does not read your location
+on iPhone. On Android, only when you tap &quot;Add this phone's location&quot;
 in a session's details, Pulse asks Android for the phone's approximate
 position once, rounds it to about 1 km and saves it with that session.
 It is never read in the background, never sent to Pulse, Sentry,
@@ -68,24 +86,26 @@ session.</li>
 <p>You delete a session in History. Uninstalling Pulse deletes everything it
 stored.</p>
 <p><strong>Reports.</strong> When you export a PDF or CSV report, Pulse hands the file to
-the Android share sheet. It goes only where you send it.</p>
+your phone's share sheet. It goes only where you send it.</p>
 <h2 id="what-leaves-your-phone">What leaves your phone</h2>
 <h3 id="crash-reports-sentry">Crash reports: Sentry</h3>
-<p>Only if you turned on &quot;Send Crash Reports&quot;: when Pulse crashes or hits an
-error, it sends a report to Sentry
+<p>When Pulse crashes or hits an error, it sends a report to Sentry
 (Functional Software, Inc.): the error type and message, the stack trace,
-the app version, the phone model and the Android version. Before sending,
+the app version, the phone model and the Android or iOS version. Before sending,
 Pulse removes file paths and anything that looks like a sound level from
 error text. Reports contain no audio, no sound levels, no session data, no
-screenshots and no user identifier. Like any internet service, Sentry sees
+screenshots and no identifier for you, your phone or your installation of
+Pulse. Like any internet service, Sentry sees
 the network address a report comes from; Pulse does not add it to the
-report.</p>
+report. We use these reports only to find and fix errors; in the EEA, the UK
+and Switzerland our legal basis is our legitimate interest in keeping Pulse
+working.</p>
 <p>Sentry keeps error events for the retention period of the Sentry plan
-Pulse uses (Sentry states up to 90 days). Turn this on or off in Settings,
-&quot;Send Crash Reports&quot;.</p>
+Pulse uses (Sentry states up to 90 days). Crash reports are on when you
+install Pulse. Turn them off at any time in Settings, &quot;Send Crash
+Reports&quot;.</p>
 <h3 id="usage-statistics-google-analytics-for-firebase">Usage statistics: Google Analytics for Firebase</h3>
-<p>Only if you turned on &quot;Share Usage Statistics&quot;, Pulse records a small
-fixed list of events: the Pro page was opened (and
+<p>On Android, Pulse records a small fixed list of events: the Pro page was opened (and
 from where), Pro was bought or restored, a session was saved (its length
 in broad bands such as &quot;10 to 60 minutes&quot;, and whether audio was kept), the
 free session limit was reached, a report was exported (Pro, free with an
@@ -97,30 +117,33 @@ opens, and in-app purchase events (the product, its name and price).</p>
 <p>Events never contain audio, sound levels, session data, notes, file paths
 or location. Pulse turns off advertising-id collection for Analytics and
 always denies Analytics the use of data for ads.</p>
-<p>Analytics stays off until you turn on the switch; turning it on is your
-consent, and turning it off withdraws it. In the free version, where the
-law requires consent (for example the EEA, the UK and Switzerland),
-Analytics also stays off until you accept the Google consent form. Google
+<p>Usage statistics are on when you install Pulse, except where the law
+requires consent (the EEA, the UK and Switzerland). There they stay off
+unless the Google consent form asks about them and you say yes. At present
+the form does not ask, so this version of Pulse sends none from there. If
+that changes, you can change your answer in Settings, &quot;Privacy Choices&quot;. If Pulse cannot check which
+rule applies to you, for example because you are offline, it sends no usage
+statistics. The iPhone app sends none. Google
 keeps user-level Analytics data for the retention period set in the
-Pulse Analytics property (Google offers 2 or 14 months). Turn this on or
-off in Settings, &quot;Share Usage Statistics&quot;.</p>
+Pulse Analytics property (Google offers 2 or 14 months). Turn usage
+statistics off at any time in Settings, &quot;Share Usage Statistics&quot;.</p>
 <h3 id="ads-google-admob-free-version">Ads: Google AdMob (free version)</h3>
 <p>The free version shows ads from Google AdMob: a banner at the bottom of
-the screen, at most one full-screen ad every 5 minutes after you close a
-session's details, and a short ad you can choose to watch to export a
-report. AdMob receives the advertising id, the network address, phone and
+the screen, at most one full-screen ad a day after you close the result of a
+measurement, and a short ad you can choose to watch to export a
+report. AdMob receives the advertising id (on Android), the network address, phone and
 app information and how you interact with ads, to show ads, limit how
 often you see them, measure them and prevent fraud. Where the law
 requires consent, a Google consent form asks you first, and you can
 change your choice later in Settings, &quot;Privacy Choices&quot;. Without consent,
 ads are not personalised. How Google uses this information:
 <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
-<p>On iPhone (from version 1.0.4), Apple's &quot;Allow apps to request to track&quot;
-prompt asks once, after the consent form and before any ad is requested.
-If you choose &quot;Ask App Not to Track&quot;, AdMob does not receive the
-advertising identifier and ads are not personalised. You can change this
-in iPhone Settings, Privacy &amp; Security, Tracking.</p>
-<p>With Pro, Pulse shows no ads and starts no ad service.</p>
+<p>On iPhone, Pulse does not ask to track you and requests only ads that are
+not personalised. Without that permission, AdMob does not receive the
+advertising identifier. If you allowed tracking in version 1.0.4, you can
+take that back in iPhone Settings, Privacy &amp; Security, Tracking.</p>
+<p>With Pro, Pulse shows no ads and starts no ad service. Google's consent
+check still runs, because it decides whether usage statistics may be sent.</p>
 <h3 id="purchases-google-play-and-the-app-store">Purchases: Google Play and the App Store</h3>
 <p>Pro is bought through Google Play on Android and through the App Store on
 iPhone. Google or Apple handles the payment; Pulse only learns whether
@@ -131,8 +154,7 @@ details.</p>
 can match their data to you on request. Data held by Sentry and Google
 expires after the retention periods above. To stop sending it, turn off the
 switches in Settings, change your ad choices in Settings, &quot;Privacy
-Choices&quot;, or reset your phone's advertising id in Android settings (on iPhone,
-turn off tracking for Pulse in Settings, Privacy &amp; Security, Tracking).</p>
+Choices&quot;, or reset your phone's advertising id in Android settings.</p>
 <h2 id="children">Children</h2>
 <p>Pulse is not directed at children under 13 and does not knowingly collect
 information from them.</p>
