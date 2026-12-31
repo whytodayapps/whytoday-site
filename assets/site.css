@@ -110,3 +110,27 @@
 @media(max-width:1050px){.tool-row,.tool-row.flip{padding:35px;gap:30px}.tool-row{grid-template-columns:1fr 230px}.tool-row.flip{grid-template-columns:230px 1fr}.also{gap:30px}}
 @media(max-width:760px){.tool-row,.tool-row.flip{grid-template-columns:1fr;padding:30px 22px}.tool-row.flip .tool-copy{order:0}.tool-row h3{font-size:26px}.plans,.also,.plan-full ul{grid-template-columns:1fr}.log-tips .guide-box{padding:28px 24px}.log-tips ul{columns:1}.spacer{height:60px}.also-phones{gap:14px;padding:30px 16px}#how .screen figcaption p{min-height:0}.subnav{flex-wrap:wrap;gap:14px 25px}.use-list a{white-space:normal}}
 @media(max-width:760px){#how .screens .screen{max-height:none;padding-bottom:0}#how .screens .screen img{max-height:330px;object-fit:cover;object-position:top}}
+
+/* Teleprompter guides and the CueJay short answers */
+.table-scroll{overflow-x:auto;margin:0 0 18px;-webkit-overflow-scrolling:touch}
+.table-scroll:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.guide-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+.guide-table th,.guide-table td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-bottom:1px solid var(--line);font-weight:400}
+.guide-table thead th{font-size:13px;font-weight:700;color:var(--muted);border-bottom-color:#c9ccc2}
+.guide-table a{text-decoration:underline;text-underline-offset:3px}
+.guide .table-note{font-size:14px;color:var(--muted)}
+.compare{margin-top:70px}
+.compare>h2{font-size:clamp(28px,3vw,40px)}
+.compare-table{min-width:980px}
+.compare-table th[scope=row]{width:17%}
+.compare-table tbody tr:first-child{background:#e3e6f2}
+.compare-table th:first-child{padding-left:14px}
+.compare .compare-method{margin-top:0}
+.qa{display:grid;grid-template-columns:1fr 1fr;gap:0 60px}
+.qa-item{border-top:1px solid var(--line);padding:26px 0 14px}
+.qa-item h3{font-size:21px;margin-bottom:10px}
+.qa-item p{font-size:15px}
+.guide .guide-figure img{margin-inline:auto}
+.guide-cards.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1050px){.guide-cards.three{grid-template-columns:1fr}}
+@media(max-width:760px){.qa{grid-template-columns:1fr}.compare{margin-top:50px}}

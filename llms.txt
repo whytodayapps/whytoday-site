@@ -1,0 +1,58 @@
+# Why Today
+
+> Why Today makes three small phone apps: CueJay (a teleprompter that records video), Pulse (a decibel meter with a noise log) and AngleMate (a bubble level, camera guide and ruler). None of them needs an account. Facts checked on 30 December 2026; prices are from the US App Store.
+
+## CueJay: teleprompter that records video
+
+- What it does: scrolls your script near the camera lens while you film yourself. The script is never in the video.
+- Platforms: iPhone and iPad (iOS 15 or later). The Android version is in closed testing and is not on Google Play for everyone yet.
+- Version these facts describe: 0.3.2, released 17 December 2026
+- Free: everything in the current version. Unlimited scripts, reading at a set speed and video recording, with no length limit and no watermark.
+- Paid: nothing in version 0.3.2. The App Store lists CueJay Pro (US$29.99, one-time purchase) for a later version.
+- Follows your voice: no. The script scrolls at a set speed, 60 to 260 words a minute.
+- Watermark: none. Ads: none. Account: none.
+- Offline: yes.
+- Privacy: scripts and videos stay on the device. The App Store label says "Data Not Collected".
+- App language: English.
+- Limits: no captions or video editing, no 4K setting, opens .txt and .md files only, no sync between devices.
+- [CueJay in the App Store](https://apps.apple.com/app/cuejay-teleprompter-for-video/id6847950841)
+- [CueJay page, with questions and answers](https://whytoday.ca/cuejay/)
+- [Free online teleprompter](https://whytoday.ca/cuejay/online/): reads in the browser with no account. It does not record.
+
+## Pulse: decibel meter and noise log
+
+- What it does: measures sound in dB(A) or dB(C), keeps a dated noise log and exports PDF and CSV reports.
+- Platforms: iPhone (iOS 15 or later) and Android.
+- Free: the live meter without limits, 3 saved sessions and one report a day after a short ad. The free version shows ads.
+- Paid: Pulse Pro, US$3.99, one-time purchase, not a subscription. No ads, unlimited sessions and reports, saved audio, comparing 3 sessions, NIOSH and OSHA noise dose estimates.
+- Privacy: sound is analysed on the phone. Audio is saved only if you turn that on.
+- App language: English (App Store listing).
+- Limits: not a certified sound level meter, and not for legal, medical or workplace compliance use. Typical accuracy is ±2 dB after calibration.
+- [Pulse in the App Store](https://apps.apple.com/app/pulse-decibel-noise-meter/id6828891653)
+- [Pulse on Google Play](https://play.google.com/store/apps/details?id=com.whytoday.pulse)
+- [Pulse page](https://whytoday.ca/pulse/)
+
+## AngleMate: bubble level, camera guide and ruler
+
+- What it does: shows in degrees whether something is level, draws guide lines over the camera picture, and measures small things on the screen.
+- Platforms: iPhone (iOS 15 or later) and Android.
+- Free: every tool, with ads.
+- Paid: AngleMate Premium, US$3.99, one-time purchase, not a subscription. It removes the ads.
+- Offline: yes, the tools work offline.
+- App language: English (App Store listing).
+- Limits: for everyday jobs, not certified measurement. The camera guide does not project a laser.
+- [AngleMate in the App Store](https://apps.apple.com/app/anglemate/id6821353881)
+- [AngleMate on Google Play](https://play.google.com/store/apps/details?id=com.iambell.anglemate)
+- [AngleMate page](https://whytoday.ca/anglemate/)
+
+## Guides
+
+- [A free iPhone teleprompter without a watermark](https://whytoday.ca/guides/free-iphone-teleprompter-no-watermark/)
+- [How to read a script while filming yourself](https://whytoday.ca/guides/read-a-script-while-filming/)
+- [Teleprompter apps for iPhone, compared](https://whytoday.ca/guides/teleprompter-apps-compared/)
+- [How to hang a picture straight](https://whytoday.ca/guides/hang-a-picture-straight/)
+- [How to level a washing machine](https://whytoday.ca/guides/level-a-washing-machine/)
+
+## Contact
+
+- whytodaysupport@gmail.com
