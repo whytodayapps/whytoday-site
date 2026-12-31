@@ -6,10 +6,10 @@
 
 - What it does: scrolls your script near the camera lens while you film yourself. The script is never in the video.
 - Platforms: iPhone and iPad (iOS 15 or later). The Android version is in closed testing and is not on Google Play for everyone yet.
-- Version these facts describe: 0.3.2, released 17 December 2026
-- Free: everything in the current version. Unlimited scripts, reading at a set speed and video recording, with no length limit and no watermark.
-- Paid: nothing in version 0.3.2. The App Store lists CueJay Pro (US$29.99, one-time purchase) for a later version.
-- Follows your voice: no. The script scrolls at a set speed, 60 to 260 words a minute.
+- Version these facts describe: 0.4.4, released 30 December 2026
+- Free: unlimited scripts, reading at a set speed and video recording, with no length limit and no watermark.
+- Paid: CueJay Pro, US$29.99, one-time purchase, not a subscription. It adds voice follow (free to try for 10 minutes).
+- Follows your voice: yes, in English, on the device and offline. Part of CueJay Pro.
 - Watermark: none. Ads: none. Account: none.
 - Offline: yes.
 - Privacy: scripts and videos stay on the device. The App Store label says "Data Not Collected".
